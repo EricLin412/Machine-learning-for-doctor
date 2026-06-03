@@ -1,0 +1,9 @@
+ml_visualization/
+├── app.py
+├── requirements.txt
+├── src/
+│   ├── __init__.py
+│   ├── data_processor.py
+│   └── ml_models.py
+└── data/
+    └── .gitkeep 
